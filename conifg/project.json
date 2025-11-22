@@ -1,0 +1,39 @@
+{
+  "project": {
+    "name": "ProjectName",
+    "objects": [
+      {
+        "id": 1,
+        "name": "range_creep"
+      }
+    ],
+    "types": [
+      {
+        "id": "1",
+        "name": "rectangle"
+      }
+    ],
+    "folders": [
+      {
+        "folder": "FolderPath",
+        "description": "", 
+        "files": [
+          {
+            "name": "00001.png",
+            "objects": [
+              {
+                "id": "1",
+                "type": "1",
+                "x": 100,
+                "y": 100,
+                "w": 100,
+                "h": 100
+              }
+            ]
+          }
+        ]
+      }
+    ]
+
+  }
+}
